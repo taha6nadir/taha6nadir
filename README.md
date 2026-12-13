@@ -63,7 +63,10 @@ Passionate about building modern web applications, exploring new technologies, a
 
 ### Software & Database Modeling
 
-**Merise (MCD, MLD) · UML**
+![Merise](https://img.shields.io/badge/Merise-101827?style=for-the-badge)
+![MCD](https://img.shields.io/badge/MCD-101827?style=for-the-badge)
+![MLD](https://img.shields.io/badge/MLD-101827?style=for-the-badge)
+![UML](https://img.shields.io/badge/UML-101827?style=for-the-badge&logo=uml&logoColor=60A5FA)
 
 ### Currently Learning
 
