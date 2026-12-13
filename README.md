@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050810,50:101827,100:2563EB&height=220&section=header&text=TAHA%20NADIR&fontSize=55&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Junior%20Full-Stack%20Developer&descAlignY=60&descSize=20" alt="Taha Nadir — Junior Full-Stack Developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=450&lines=Code.+Create.+Evolve.;Junior+Full-Stack+Developer;Open+to+Internships" alt="Code. Create. Evolve. — Open to internships" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=450&lines=Code.+Create.+Evolve.;Junior+Full-Stack+Developer" alt="Code. Create. Evolve." />
 
 <br/>
 
@@ -22,7 +22,6 @@ Passionate about building modern web applications, exploring new technologies, a
 
 - Currently learning **Laravel**
 - Interested in **Full-Stack Web Development**
-- Open to **internships and collaboration**
 - Based in **Tetouan, Morocco**
 
 ---
